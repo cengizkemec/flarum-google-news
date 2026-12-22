@@ -40,15 +40,15 @@
     },
     "require": {
         "php": "^8.3",
-        "flarum/core": "^2.0.0",
+        "flarum/core": "^2.1.0",
         "ext-json": "*",
         "ext-libxml": "*"
     },
     "require-dev": {
-        "flarum/tags": "^2.0.0",
-        "flarum/testing": "^2.0.0",
-        "fof/blog": "^2.0.0@beta",
-        "fof/seo": "^4.0@beta",
+        "flarum/tags": "^2.1.0",
+        "flarum/testing": "^2.1.0",
+        "fof/blog": "^2.1.0",
+        "fof/seo": "^4.1.0",
         "phpunit/phpunit": "^12.5"
     },
     "suggest": {

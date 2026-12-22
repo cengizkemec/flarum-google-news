@@ -150,12 +150,36 @@ export default class GoogleNewsPage extends ExtensionPage {
               : t('status.not_installed'),
             status.fof_blog.installed && status.fof_blog.enabled ? 'success' : 'muted'
           )}
-          {this.statusCard(t('status.news_sitemap'), status.features.news_sitemap ? t('status.enabled') : t('status.disabled'), status.features.news_sitemap ? 'success' : 'muted')}
-          {this.statusCard(t('status.content_sitemap'), status.features.content_sitemap ? t('status.enabled') : t('status.disabled'), status.features.content_sitemap ? 'success' : 'muted')}
-          {this.statusCard(t('status.rss'), status.features.rss ? t('status.enabled') : t('status.disabled'), status.features.rss ? 'success' : 'muted')}
-          {this.statusCard(t('status.atom'), status.features.atom ? t('status.enabled') : t('status.disabled'), status.features.atom ? 'success' : 'muted')}
-          {this.statusCard(t('status.structured_data'), status.features.structured_data ? t('status.enabled') : t('status.disabled'), status.features.structured_data ? 'success' : 'muted')}
-          {this.statusCard(t('status.last_refresh'), status.cache.last_refresh ? this.formatDate(status.cache.last_refresh) : t('status.never'), status.cache.last_refresh ? 'success' : 'muted')}
+          {this.statusCard(
+            t('status.news_sitemap'),
+            status.features.news_sitemap ? t('status.enabled') : t('status.disabled'),
+            status.features.news_sitemap ? 'success' : 'muted'
+          )}
+          {this.statusCard(
+            t('status.content_sitemap'),
+            status.features.content_sitemap ? t('status.enabled') : t('status.disabled'),
+            status.features.content_sitemap ? 'success' : 'muted'
+          )}
+          {this.statusCard(
+            t('status.rss'),
+            status.features.rss ? t('status.enabled') : t('status.disabled'),
+            status.features.rss ? 'success' : 'muted'
+          )}
+          {this.statusCard(
+            t('status.atom'),
+            status.features.atom ? t('status.enabled') : t('status.disabled'),
+            status.features.atom ? 'success' : 'muted'
+          )}
+          {this.statusCard(
+            t('status.structured_data'),
+            status.features.structured_data ? t('status.enabled') : t('status.disabled'),
+            status.features.structured_data ? 'success' : 'muted'
+          )}
+          {this.statusCard(
+            t('status.last_refresh'),
+            status.cache.last_refresh ? this.formatDate(status.cache.last_refresh) : t('status.never'),
+            status.cache.last_refresh ? 'success' : 'muted'
+          )}
           {this.statusCard(t('status.cache_store'), status.cache.store, 'muted')}
           {this.statusCard(
             t('status.seo_extensions'),
@@ -232,8 +256,8 @@ export default class GoogleNewsPage extends ExtensionPage {
         )}
 
         <p className="helpText GoogleNewsVersion">
-          Flarum {status.compatibility.flarum_version} · PHP {status.compatibility.php_version} ·{' '}
-          {t('status.version')} {status.compatibility.extension_version ?? '-'}
+          Flarum {status.compatibility.flarum_version} · PHP {status.compatibility.php_version} · {t('status.version')}{' '}
+          {status.compatibility.extension_version ?? '-'}
         </p>
       </div>
     );

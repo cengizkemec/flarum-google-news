@@ -4,6 +4,14 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [1.1.0] - 2026-12-22
+
+### Changed
+
+- Added Flarum 2.1 support and bumped `flarum/core` to `^2.1.0`.
+- Updated test dependencies to Flarum Tags `^2.1`, FoF Blog `^2.1` and FoF SEO `^4.1`.
+- Updated the frontend toolchain to `flarum-webpack-config` 3.1 and Prettier 3.
+
 ## [1.0.1] - 2026-11-20
 
 ### Fixed

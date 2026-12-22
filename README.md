@@ -1,6 +1,6 @@
 # Flarum Google News
 
-A professional, publisher-independent Google News integration for [Flarum](https://flarum.org) 2.0+.
+A professional, publisher-independent Google News integration for [Flarum](https://flarum.org) 2.1+.
 
 Flarum Google News helps public Flarum content become easier for Google to crawl and understand. It adds a Google News sitemap, structured data, RSS/Atom feeds, canonical URLs and server-rendered SEO metadata. It integrates optionally with [FriendsOfFlarum Blog](https://github.com/FriendsOfFlarum/blog) and continues to work without it.
 
@@ -62,9 +62,9 @@ Flarum Google News helps public Flarum content become easier for Google to crawl
 ## Requirements
 
 - PHP 8.3 or newer
-- Flarum 2.0 or newer
+- Flarum 2.1 or newer
 - `ext-json` and `ext-libxml`
-- Optional: `fof/blog` 2.0 (beta or stable when available)
+- Optional: `fof/blog` 2.1 or newer
 - Optional: `flarum/tags` (installed by FoF Blog)
 - Optional: `fof/seo` (compatibility mode detects its output)
 
